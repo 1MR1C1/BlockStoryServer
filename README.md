@@ -15,11 +15,11 @@ Linux only for now. The game's server part only ships in the Linux version of Bl
 - **Worlds** - make new worlds, import ones from the game, switch between them, each with its own settings.
 - **Start / stop / restart** - the world saves by itself when the server stops. Save any time with one button.
 - **Players** - see who's online, whitelist and admin lists.
-- **Mods per world** - pick which mods a world uses. Everyone joining gets just those, and you can force mod settings so every player plays by the same rules.
+- **Mods per world** - pick which mods a world uses. You choose if players may also bring their own client side mods, and you can force mod settings so everyone plays by the same rules.
 - **Mod store** - browse and add mods from the BSMK store right in the app, and keep them up to date.
 - **Backups** - back a world up and roll it back.
-- **Friends** - Steam invites so friends can join without port forwarding.
-- **Console** - the server's live log.
+- **Friends** - Steam invites or a join code, no port forwarding needed.
+- **Console** - the server's live log, plus the old ones. Logs are kept by date.
 - **Updates itself** - new versions download and install on their own, the app just asks you to restart.
 
 ## Requirements
